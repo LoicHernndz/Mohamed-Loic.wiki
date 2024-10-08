@@ -1,5 +1,7 @@
 == Dungeon Crawlers ==
-Ce sous-genre se focalise sur l'exploration d'environnement que forment les différents niveaux. Les différents niveaux ont généralement des patternes constants, donc à chaque essais, le joueur peut prendre avantage de ses connaissances sur l'archétype des différents niveaux pour optimiser au mieux.
+Ce sous-genre se focalise sur l'exploration d'environnement que forment les différents niveaux. Un effort important est donc consacré dans la conception des niveaux du jeux, pour qu'ils paraissent uniques, complexes et riches. Un aspect non-linéaire sera alors souvent envisagé dans la progression entre les niveaux : par exemple, le développeur pourra construire différents types de donjons qui pourront être sélectionné comme premier niveau d'une partie et un seul sera choisi aléatoirement, et ainsi de suite au prochain niveau. Le joueur risque dont très peu d'avoir deux essais avec la même suite de niveaux. Pour aller encore plus loin, presque tous les Dungeon Crawlers utilise la Génération Procédurale : le développeur ne créé pas le niveau à la main, ou éventuellement que certains bout, puis laisse le jeu générer le donjon lui-même avec certaines restrictions et règles seulement (le jeu sait que la  
+
+ Les différents niveaux ont généralement des paternes constants, donc à chaque essais, le joueur peut prendre avantage de ses connaissances sur l'archétype des différents niveaux pour optimiser au mieux.
 
 == Deck building ==
 
