@@ -8,8 +8,8 @@
 ::::3. Style
 
 ;Les ''Pionnier'' des Rogue-Lite
-::1.Leurs inspirations 
-:::2. ls jeux qui ont aidé a l'évolution de ce genre 
+::1. Leurs inspirations 
+:::2. Les jeux qui ont aidé a l'évolution de ce genre 
 
 === Sous-genres ===
 dsfc
