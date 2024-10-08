@@ -7,7 +7,7 @@ Les différents niveaux ont généralement des paternes constants, donc à chaqu
 Une large majorité des Rogue-Lites aujourd'hui sont des Dungeon Crawlers aujourd'hui, grâce à la banalisation de la génération procédurale et l'attrait d'une expérience unique à chaque parties. The Binding of Isaac et Spelunky sont iconiques dans ce genre.  
 
 == Deck building ==
-Ce sous genre du Rogue-Lite revient aux origines du genre en mettant en avant le style de jeu "tour par tour".  
+Ce sous genre du Rogue-Lite revient aux origines du genre en mettant en avant le style de jeu "tour par tour". Ils s'inspirent de nombreux éléments de jeux de cartes historiques, des plus modernes comme Magic au plus modernes comme le Poker, tout en les modifiants avec des mécaniques uniques aux jeux vidéos. La tournure qui fait de ces jeux des Rogue-Lites est le fait de débloquer par exemple des nouvelles cartes à chaque parties, ou parfois même débloquer des nouveaux joueurs soien
 
 == Rogue-Like ==
 
