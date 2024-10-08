@@ -1,7 +1,13 @@
 == Rogue-Like ==
 
 === Histoire ===
-zae
+
+;Présentation des Rogue-Lite
+:1. Histoire 
+:2. Dates 
+:3. Style
+# Les ''pionnier'' des Rogue-Lite
+
 
 === Sous-genres ===
 dsfc
