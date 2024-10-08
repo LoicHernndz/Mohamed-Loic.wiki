@@ -3,12 +3,13 @@
 === Histoire ===
 
 ;Présentation des Rogue-Lite
-:1. Histoire 
-:2. Dates 
-:3. Style
-;Les ''pionnier'' des Rogue-Lite
-:1.Leurs inspirations 
-:2. ls jeux qui ont aidé a l'évolution de ce genre 
+::1. Histoire 
+:::2. Dates 
+::::3. Style
+
+;Les ''Pionnier'' des Rogue-Lite
+::1.Leurs inspirations 
+:::2. ls jeux qui ont aidé a l'évolution de ce genre 
 
 === Sous-genres ===
 dsfc
