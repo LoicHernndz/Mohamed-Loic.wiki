@@ -1,1 +1,5 @@
-'''''LES ROGUE-LIKE UN SOUS-GENRE DE JEUX DE ROLES
+== Histoire == 
+''''' Présentation des Rogue-Lite'''''
+
+Les jeux "rogue-like" sont vraiment captivants ! Ils attirent de plus en plus l'attention des joueurs de jeux vidéo en quête de sensations fortes. Ce genre de jeux, malgré son côté rétro, est complexe en raison de sa difficulté. Pour le terminer d'un seul coup, il faut maîtriser de nombreuses mécaniques et découvrir des Easter Egg et des secrets qui nous permettront d’avancer après chaque réincarnation de notre personnages .
+
