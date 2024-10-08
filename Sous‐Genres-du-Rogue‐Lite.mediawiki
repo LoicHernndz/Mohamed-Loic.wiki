@@ -1,5 +1,5 @@
 == Dungeon Crawlers ==
-Ce sous-genre se focalise
+Ce sous-genre se focalise sur l'exploration d'environnement que forment les différents niveaux. Les différents niveaux ont généralement des patternes constants, donc à chaque essais, le joueur peut prendre avantage de ses connaissances sur l'archétype des différents niveaux pour optimiser au mieux.
 
 == Deck building ==
 
