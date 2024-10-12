@@ -25,6 +25,8 @@ Les Rogue-Lite se caractérisent par une série d'éléments distinctifs qui les
 
 La mort permanente est un autre pilier des Rogue-Lite. Lorsqu'un personnage meurt, le joueur doit recommencer le jeu depuis le début. Cependant, à la différence des Rogue-like classiques, les Rogue-Lite permettent souvent de conserver certains éléments acquis, comme des améliorations ou des compétences, d'une partie à l'autre. Cette progression permanente adoucit la nature punitive mais encourage également les joueurs à persévérer, en offrant une sensation de progression continue. Cela crée un équilibre délicat entre défi et récompense, où chaque échec est aussi une opportunité d'apprendre et de s'améliorer.
 
+::::::::::::::[[https://github.com/LoicHernndz/Mohamed-Loic/blob/main/30.jpg|height=300px]]
+
 Les Rogue-Lite sont également connus pour leur difficulté élevée. Ces jeux exigent des compétences précises, une bonne connaissance des mécaniques de jeu et une grande capacité d'adaptation. Chaque ennemi, chaque piège et chaque niveau peut représenter un défi significatif, nécessitant des réflexes rapides et une stratégie astucieuse. Cette difficulté est souvent équilibrée par la satisfaction de surmonter des obstacles ardus et de réaliser des progrès tangibles.
 ------------------
 
