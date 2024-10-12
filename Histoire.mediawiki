@@ -8,7 +8,7 @@ Les jeux Rogue-Lite sont vraiment captivants ! Ils attirent de plus en plus l'at
 Les Rogue-Lite s'inspirent principalement des Rogue-like. Contrairement aux Rogue-Lite, les Rogue-like ne proposent pas d'évolution ou de changement après la mort du personnage. Notre joueur revient juste au spawn sans évolution ni changement au gameplay. Le terme Rogue-like est né du jeu ''Rogue'', l'un des pionniers de ce style qu'est le Rogue-Lite.
 
 ::::::::::::::[[https://github.com/LoicHernndz/Mohamed-Loic/blob/main/Rogue_Screen_Shot_CAR.png|height=300px]]
---------------------------
+
 ;Évolution du Genre
 
 Depuis la sortie de ''Rogue'' en 1980, le genre n'a cessé d'évoluer. Dans les années 1990, les premiers jeux directement inspirés par ''Rogue'' ont commencé à émerger, posant les fondations de ce qui deviendra plus tard les Rogue-Lite. Ces premiers jeux ont exploré la richesse des mécaniques de ''Rogue'' tout en cherchant à les adapter et à les améliorer. Au début des années 2000, les développeurs indépendants ont expérimenté avec la formule Rogue et introduit des éléments modernes tels que la progression persistante entre les parties. Ce fut une période de grande innovation où de nombreux concepts novateurs ont été testés et affinés.
@@ -19,7 +19,7 @@ C'est véritablement à partir de 2008 que le genre des Rogue-Lite a commencé �
 
 
 Depuis 2015, le genre des Rogue-Lite a continué à se perfectionner et à se diversifier. Les développeurs ont intégré des mécaniques d'autres genres, tels que l'action, les RPG, les jeux de plateforme et même les jeux de cartes, enrichissant ainsi l'expérience de jeu. La profondeur narrative a été considérablement augmentée, offrant aux joueurs des histoires plus complexes et engageantes. Cette période a également vu une adoption croissante des Rogue-Lite par le grand public et les critiques, consolidant leur place dans l'industrie du jeu vidéo.
---------------------------
+
 
 ;Mécaniques de Jeu
 
@@ -31,7 +31,8 @@ La mort permanente est un autre pilier des Rogue-Lite. Lorsqu'un personnage meur
 ::::::::::::::[[https://github.com/LoicHernndz/Mohamed-Loic/blob/main/30.jpg|height=300px]]
 
 Les Rogue-Lite sont également connus pour leur difficulté élevée. Ces jeux exigent des compétences précises, une bonne connaissance des mécaniques de jeu et une grande capacité d'adaptation. Chaque ennemi, chaque piège et chaque niveau peut représenter un défi significatif, nécessitant des réflexes rapides et une stratégie astucieuse. Cette difficulté est souvent équilibrée par la satisfaction de surmonter des obstacles ardus et de réaliser des progrès tangibles.
-------------------
+
+
 
 ;Diversité du Gameplay 
 
