@@ -5,4 +5,4 @@ Les jeux "rogue-lite" sont vraiment captivants ! Ils attirent de plus en plus l'
 
 Les Rogue-Lite s'inspire principalement des Rogue-Like qui eux contrairement au rogue lite ne propose pas d'évolution ou de changement apres la mort du personnage notre joueur reviens juste au spawn sans evolution ni changement au gameplay le terme rogue like est nee du jeu Rogue l'un des pionnier de ce style qu'est le rogue lite .   
 
-[[https://cdn.discordapp.com/attachments/1290291349714632785/1294634970920259685/Rogue_Screen_Shot_CAR.png?ex=670bba46&is=670a68c6&hm=1951e68e215db9c87c8b2440a79512780d9cbcdde46e394a3aeedacf155684cc&|frame|ROGUE-GAMEPLAY-IMAGE]]
+[[https://www.google.com/urlsa=i&url=https%3A%2F%2Ffr.m.wikipedia.org%2Fwiki%2FFichier%3ARogue_Screen_Shot_CAR.PNG&psig=AOvVaw3wfbYkRgCMh7e_nFLliWZi&ust=1728820018493000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCJD04NTiiIkDFQAAAAAdAAAAABAE|frame|ROGUE-GAMEPLAY-IMAGE]]
