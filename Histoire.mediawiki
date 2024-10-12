@@ -1,10 +1,12 @@
-== Présentation des Rogue-Lite ==
+== Histoire  ==
 
-=== Histoire ===
+=== Présentation des Rogue-Lite ===
 
 Les jeux Rogue-Lite sont vraiment captivants ! Ils attirent de plus en plus l'attention des joueurs de jeux vidéo en quête de sensations fortes. Ce genre de jeux, malgré son côté rétro, est complexe en raison de sa difficulté. Pour le terminer d'un seul coup, il faut maîtriser de nombreuses mécaniques et découvrir des Easter Eggs et des secrets qui nous permettront d’avancer après chaque réincarnation de notre personnage.
 
 Les Rogue-Lite s'inspirent principalement des Rogue-like. Contrairement aux Rogue-Lite, les Rogue-like ne proposent pas d'évolution ou de changement après la mort du personnage. Notre joueur revient juste au spawn sans évolution ni changement au gameplay. Le terme Rogue-like est né du jeu ''Rogue'', l'un des pionniers de ce style qu'est le Rogue-Lite.
+
+[[https://github.com/LoicHernndz/Mohamed-Loic/blob/main/Rogue_Screen_Shot_CAR.png]]
 
 === Évolution du Genre ===
 
