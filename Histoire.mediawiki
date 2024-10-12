@@ -1,8 +1,29 @@
-== Histoire == 
-''''' Présentation des Rogue-Lite'''''
+== Présentation des Rogue-Lite ==
 
-Les jeux "rogue-lite" sont vraiment captivants ! Ils attirent de plus en plus l'attention des joueurs de jeux vidéo en quête de sensations fortes. Ce genre de jeux, malgré son côté rétro, est complexe en raison de sa difficulté. Pour le terminer d'un seul coup, il faut maîtriser de nombreuses mécaniques et découvrir des Easter Egg et des secrets qui nous permettront d’avancer après chaque réincarnation de notre personnages.
+=== Histoire ===
 
-Les Rogue-Lite s'inspire principalement des Rogue-Like qui eux contrairement au rogue lite ne propose pas d'évolution ou de changement apres la mort du personnage notre joueur reviens juste au spawn sans evolution ni changement au gameplay le terme rogue like est nee du jeu Rogue l'un des pionnier de ce style qu'est le rogue lite .   
+Les jeux Rogue-Lite sont vraiment captivants ! Ils attirent de plus en plus l'attention des joueurs de jeux vidéo en quête de sensations fortes. Ce genre de jeux, malgré son côté rétro, est complexe en raison de sa difficulté. Pour le terminer d'un seul coup, il faut maîtriser de nombreuses mécaniques et découvrir des Easter Eggs et des secrets qui nous permettront d’avancer après chaque réincarnation de notre personnage.
 
-[[https://www.google.com/urlsa=i&url=https%3A%2F%2Ffr.m.wikipedia.org%2Fwiki%2FFichier%3ARogue_Screen_Shot_CAR.PNG&psig=AOvVaw3wfbYkRgCMh7e_nFLliWZi&ust=1728820018493000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCJD04NTiiIkDFQAAAAAdAAAAABAE|frame|ROGUE-GAMEPLAY-IMAGE]]
+Les Rogue-Lite s'inspirent principalement des Rogue-like. Contrairement aux Rogue-Lite, les Rogue-like ne proposent pas d'évolution ou de changement après la mort du personnage. Notre joueur revient juste au spawn sans évolution ni changement au gameplay. Le terme Rogue-like est né du jeu ''Rogue'', l'un des pionniers de ce style qu'est le Rogue-Lite.
+
+=== Évolution du Genre ===
+
+Depuis la sortie de ''Rogue'' en 1980, le genre n'a cessé d'évoluer. Dans les années 1990, les premiers jeux directement inspirés par ''Rogue'' ont commencé à émerger, posant les fondations de ce qui deviendra plus tard les Rogue-Lite. Ces premiers jeux ont exploré la richesse des mécaniques de ''Rogue'' tout en cherchant à les adapter et à les améliorer. Au début des années 2000, les développeurs indépendants ont expérimenté avec la formule Rogue et introduit des éléments modernes tels que la progression persistante entre les parties. Ce fut une période de grande innovation où de nombreux concepts novateurs ont été testés et affinés.
+
+C'est véritablement à partir de 2008 que le genre des Rogue-Lite a commencé à gagner en popularité, coïncidant avec l'essor des jeux indépendants. Les développeurs ont mis en avant des mécaniques de jeu sophistiquées comme la génération procédurale de niveaux et les systèmes de progression persistants, tout en intégrant des histoires captivantes et des personnages évolutifs. Entre 2010 et 2015, les Rogue-Lite ont intégré des éléments narratifs plus profonds et des systèmes de progression des personnages, permettant aux joueurs de sentir une progression tangible malgré la difficulté souvent élevée. Cette période a vu l'émergence de nombreux titres emblématiques qui ont redéfini les attentes des joueurs vis-à-vis du genre.
+
+Depuis 2015, le genre des Rogue-Lite a continué à se perfectionner et à se diversifier. Les développeurs ont intégré des mécaniques d'autres genres, tels que l'action, les RPG, les jeux de plateforme et même les jeux de cartes, enrichissant ainsi l'expérience de jeu. La profondeur narrative a été considérablement augmentée, offrant aux joueurs des histoires plus complexes et engageantes. Cette période a également vu une adoption croissante des Rogue-Lite par le grand public et les critiques, consolidant leur place dans l'industrie du jeu vidéo.
+
+=== Mécaniques de Jeu ===
+
+Les Rogue-Lite se caractérisent par une série d'éléments distinctifs qui les rendent à la fois captivants et extrêmement exigeants. L'un des traits les plus marquants est la génération procédurale des niveaux. Contrairement aux jeux traditionnels où les niveaux sont préconçus, les Rogue-Lite utilisent des algorithmes pour créer des environnements uniques à chaque partie. Cela garantit que chaque tentative offre une nouvelle expérience, obligeant les joueurs à s'adapter constamment à des situations inédites et imprévisibles.
+
+La mort permanente est un autre pilier des Rogue-Lite. Lorsqu'un personnage meurt, le joueur doit recommencer le jeu depuis le début. Cependant, à la différence des Rogue-like classiques, les Rogue-Lite permettent souvent de conserver certains éléments acquis, comme des améliorations ou des compétences, d'une partie à l'autre. Cette progression permanente adoucit la nature punitive mais encourage également les joueurs à persévérer, en offrant une sensation de progression continue. Cela crée un équilibre délicat entre défi et récompense, où chaque échec est aussi une opportunité d'apprendre et de s'améliorer.
+
+Les Rogue-Lite sont également connus pour leur difficulté élevée. Ces jeux exigent des compétences précises, une bonne connaissance des mécaniques de jeu et une grande capacité d'adaptation. Chaque ennemi, chaque piège et chaque niveau peut représenter un défi significatif, nécessitant des réflexes rapides et une stratégie astucieuse. Cette difficulté est souvent équilibrée par la satisfaction de surmonter des obstacles ardus et de réaliser des progrès tangibles.
+
+=== Diversité du Gameplay ===
+
+Un autre aspect clé des Rogue-Lite est leur diversité de gameplay. Ils intègrent souvent des éléments de différents genres, tels que les jeux de tir, les RPG, les jeux de plateforme et même les jeux de cartes. Cette variété permet de créer des expériences de jeu riches et multifacettes, où les joueurs peuvent découvrir de nouvelles façons de jouer à chaque partie. Que ce soit en explorant des donjons générés de manière procédurale, en affrontant des hordes d'ennemis avec des compétences uniques, ou en collectant des objets rares qui peuvent changer le cours du jeu, les Rogue-Lite offrent une richesse et une profondeur de gameplay incomparable.
+
+
