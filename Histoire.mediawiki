@@ -3,5 +3,5 @@
 
 Les jeux "rogue-lite" sont vraiment captivants ! Ils attirent de plus en plus l'attention des joueurs de jeux vidéo en quête de sensations fortes. Ce genre de jeux, malgré son côté rétro, est complexe en raison de sa difficulté. Pour le terminer d'un seul coup, il faut maîtriser de nombreuses mécaniques et découvrir des Easter Egg et des secrets qui nous permettront d’avancer après chaque réincarnation de notre personnages.
 
-  Les Rogue-Lite s'inspire principalement des Rogue-Like qui eux contrairement au rogue lite ne propose pas d'évolution ou de changement apres la mort du personnage notre joueur reviens juste au spawn sans evolution ni changement au gameplay le terme rogue like est nee du jeu Rogue l'un des pionnier de ce style qu'est le rogue lite .   
+Les Rogue-Lite s'inspire principalement des Rogue-Like qui eux contrairement au rogue lite ne propose pas d'évolution ou de changement apres la mort du personnage notre joueur reviens juste au spawn sans evolution ni changement au gameplay le terme rogue like est nee du jeu Rogue l'un des pionnier de ce style qu'est le rogue lite .   
 
