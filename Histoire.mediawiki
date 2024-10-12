@@ -29,5 +29,5 @@ Les Rogue-Lite sont également connus pour leur difficulté élevée. Ces jeux e
 === Diversité du Gameplay ===
 
 Un autre aspect clé des Rogue-Lite est leur diversité de gameplay. Ils intègrent souvent des éléments de différents genres, tels que les jeux de tir, les RPG, les jeux de plateforme et même les jeux de cartes. Cette variété permet de créer des expériences de jeu riches et multifacettes, où les joueurs peuvent découvrir de nouvelles façons de jouer à chaque partie. Que ce soit en explorant des donjons générés de manière procédurale, en affrontant des hordes d'ennemis avec des compétences uniques, ou en collectant des objets rares qui peuvent changer le cours du jeu, les Rogue-Lite offrent une richesse et une profondeur de gameplay incomparable.
-
+[[https://github.com/LoicHernndz/Mohamed-Loic/blob/main/slay-the-spire-roguelike-a-la-carte-5c510c72.jpg]]
 
