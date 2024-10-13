@@ -5,7 +5,7 @@
 :1.Présentation des Rogue-Lite
 ::2. Evolution du genre
 :::3. Mécanique du jeu
-::::4. Caractéristique 
+::::4. Diversité du Gameplay
 
 ;Les ''Pionnier'' des Rogue-Lite
 ::1. Leurs inspirations 
