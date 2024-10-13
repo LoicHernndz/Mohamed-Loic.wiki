@@ -3,8 +3,8 @@
 === Histoire ===
 
 *[[Histoire|Présentation des Rogue-Lite]]
-::2. Evolution du genre
-:::3. Mécanique du jeu
+*[[Histoire|Évolution du Genre]]
+*[[Histoire|Mécanique du jeu]]
 ::::4. Diversité du Gameplay
 
 ;Les ''Pionnier'' des Rogue-Lite
