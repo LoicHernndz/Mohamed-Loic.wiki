@@ -7,10 +7,6 @@
 *[[Histoire|Mécanique du jeu]]
 *[[Histoire|Diversité du Gameplay]]
 
-;Les ''Pionnier'' des Rogue-Lite
-::1. Leurs inspirations 
-:::2. Les jeux qui ont aidé a l'évolution de ce genre 
-
 === Sous-genres ===
 dsfc
 
