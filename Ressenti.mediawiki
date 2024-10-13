@@ -36,9 +36,9 @@
 
 ::Le genre Rogue-Lite, beaucoup moins restrictif que son ancêtre, le Rogue-Like, se paire extrêmement bien avec de très nombres autres styles de jeux. Là où le Rogue-Like restreint ces jeux à être des jeux de rôles tour par tour, les Rogues se représentent sous des formes très différentes et variés, ainsi, nombreux de mes préférés ne partagent même pas les mêmes caractéristiques en réalité : 
 
-*''Enter the Gungeon'' est un twin-stick shooter, Shoot 'em Up, bullet-hell, qui se présente avec une vue plongeante au dessus du personnage où il faut affronter de nombreux ennemis dans chaque salle et éviter de nombreux projectiles.
-*''Slay the Spire'' est un jeu Deck-Building, c'est à dire un jeu de cartes où chaque carte représente une attaque ou action et coûte de l'énergie à utiliser, l'attention se portant donc sur la façon dont on construit notre inventaire de cartes, sachant que l'on ne choisit pas lesquels seront piochées à chaque tour.
-*''Risk of Rain 2'' est un jeu de tir à la 3ème personne qui se joue dans un monde 3D, avec de nombreux personnages à jouer ayant tous des capacités différentes, des ennemis variés, nombreux et avec différentes variantes selon le temps passé dans la partie, et de nombreux objets qui peuvent créer des combinaisons très satisfaisantes.
+*''[https://store.steampowered.com/app/311690/Enter_the_Gungeon/ Enter the Gungeon]'' est un twin-stick shooter, Shoot 'em Up, bullet-hell, qui se présente avec une vue plongeante au dessus du personnage où il faut affronter de nombreux ennemis dans chaque salle et éviter de nombreux projectiles.
+*''[https://store.steampowered.com/app/646570/Slay_the_Spire/ Slay the Spire]'' est un jeu Deck-Building, c'est à dire un jeu de cartes où chaque carte représente une attaque ou action et coûte de l'énergie à utiliser, l'attention se portant donc sur la façon dont on construit notre inventaire de cartes, sachant que l'on ne choisit pas lesquels seront piochées à chaque tour.
+*''[https://store.steampowered.com/app/632360/Risk_of_Rain_2/ Risk of Rain 2]'' est un jeu de tir à la 3ème personne qui se joue dans un monde 3D, avec de nombreux personnages à jouer ayant tous des capacités différentes, des ennemis variés, nombreux et avec différentes variantes selon le temps passé dans la partie, et de nombreux objets qui peuvent créer des combinaisons très satisfaisantes.
 *Des plateformers, des FPS, des RPGs, et bien plus...
 
 === Le charme du jeu indépendant ===
