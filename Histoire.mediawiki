@@ -13,7 +13,7 @@ Les Rogue-Lite s'inspirent principalement des Rogue-like. Contrairement aux Rogu
 
 Depuis la sortie de ''Rogue'' en 1980, le genre n'a cessé d'évoluer. Dans les années 1990, les premiers jeux directement inspirés par ''Rogue'' ont commencé à émerger, posant les fondations de ce qui deviendra plus tard les Rogue-Lite. Ces premiers jeux ont exploré la richesse des mécaniques de ''Rogue'' tout en cherchant à les adapter et à les améliorer. Au début des années 2000, les développeurs indépendants ont expérimenté avec la formule Rogue et introduit des éléments modernes tels que la progression persistante entre les parties. Ce fut une période de grande innovation où de nombreux concepts novateurs ont été testés et affinés.
 
-::::::::::::::[[https://github.com/LoicHernndz/Mohamed-Loic/blob/main/Roguelike-vs-Roguelite-1.jpg|height=300px]]
+:::::::::::::[[https://github.com/LoicHernndz/Mohamed-Loic/blob/main/Roguelike-vs-Roguelite-1.jpg|height=300px]]
 
 C'est véritablement à partir de 2008 que le genre des Rogue-Lite a commencé à gagner en popularité, coïncidant avec l'essor des jeux indépendants. Les développeurs ont mis en avant des mécaniques de jeu sophistiquées comme la génération procédurale de niveaux et les systèmes de progression persistants, tout en intégrant des histoires captivantes et des personnages évolutifs. Entre 2010 et 2015, les Rogue-Lite ont intégré des éléments narratifs plus profonds et des systèmes de progression des personnages, permettant aux joueurs de sentir une progression tangible malgré la difficulté souvent élevée. Cette période a vu l'émergence de nombreux titres emblématiques qui ont redéfini les attentes des joueurs vis-à-vis du genre.
 
