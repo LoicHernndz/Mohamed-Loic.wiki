@@ -1,19 +1,27 @@
-= Dungeon Crawlers =
+== Dungeon Crawlers ==
 Ce sous-genre se focalise sur l'exploration d'environnements labyrinthiques que forment les différents niveaux. Un effort important est donc consacré à la conception des niveaux du jeu, pour qu'ils paraissent uniques, complexes et riches. Un aspect non-linéaire sera alors souvent envisagé dans la progression entre les niveaux : par exemple, le développeur pourra construire donjons aux thèmes et mécaniques différents qui pourront être sélectionnés comme le premier niveau d'une partie et un seul sera choisi aléatoirement, ainsi de suite au prochain niveau... Le joueur risque donc très peu d'avoir deux parties avec la même suite de niveaux. 
 <br><br>
 Pour aller encore plus loin, presque tous les Dungeon Crawlers utilise la Génération Procédurale : le développeur ne créé pas le niveau à la main, ou éventuellement que certains morceaux, puis laisse le jeu construire un donjon lui-même avec certaines restrictions et règles seulement (par exemple : ci-dessous, le jeu sait que la salle de boss doit être à une distance minimum donné du départ, qu'il doit placer un magasin, une salle secrète et une salle avec un objet, une quantité moyenne de salle selon le niveau, etc...).
 :::::::::::::::::::[[https://github.com/LoicHernndz/Mohamed-Loic/blob/main/proceduralGen.gif|Test]]
 Les différents niveaux ont généralement des paternes constants, donc à chaque essais, le joueur peut prendre avantage de ses connaissances de la structure des différents niveaux pour optimiser au mieux ses ressources. Ceci récompense donc majoritairement un joueur attentif pour ces connaissances profondes qu'il a acquis sur le jeu essais après essais, plus que sur ses capacités ou les éléments qu'il a pu débloquer à un certain stade du jeu. 
 <br><br>
-Une large majorité des Rogue-Lites aujourd'hui sont des Dungeon Crawlers aujourd'hui, grâce à la banalisation de la génération procédurale et l'attractivité d'une expérience unique à chaque parties. The Binding of Isaac et Spelunky sont iconiques des jeux iconiques dans ce sous-genre.  
+Une large majorité des Rogue-Lites aujourd'hui sont des Dungeon Crawlers, grâce à la banalisation de la génération procédurale et l'attractivité d'une expérience unique à chaque parties. The Binding of Isaac et Spelunky sont iconiques des jeux iconiques dans ce sous-genre.  
 
-= Deck building =
+== Deck building ==
 Ce sous-genre du Rogue-Lite revient aux origines en mettant en avant le style de jeu "tour par tour". Ils s'inspirent de nombreux éléments de jeux de cartes historiques, des plus modernes comme Magic The Gathering au plus anciens comme le Poker, tout en les modifiants avec des mécaniques uniques aux jeux vidéos. La tournure qui fait de ces jeux des Rogue-Lites est le fait de débloquer par exemple des nouvelles cartes à chaque parties, ou parfois même débloquer des nouveaux "personnages", qui représentent des nouvelles règles et capacités ajoutés au jeu de base. <br>
 Ces jeux sacrifient l'action et l'idée d'urgence pour donner plutôt place à la stratégie et aux connaissances profondes du fonctionnement du jeu.
 ::::::::::::[[https://github.com/LoicHernndz/Mohamed-Loic/blob/main/Balatro.1920x1080.jpg|height=360px|width=640px]]
 Il y a eu une certaine émergence de ce style de jeux récemment, que l'on pourrait attribuer au succès par exemple de Balatro et Slay The Spire.
 
-= Rogue-Like =
-En réalité, le Rogue-Like est plutôt l'ancêtre du Rogue-Lite, car le Rogue-Lite est en réalité une évolution du de celui-ci. Cependant, au fur du temps, le Rogue-Lite est devenu si populaire qu'il a largement dépassé le succès initial du Rogue-Like. Aujourd'hui, très peu de réels Rogue-Like sont créés aujourd'hui, et encore moins de ceux-ci trouve un réel succès. La plupart des personnes catégorisent des jeux comme des Rogue-Like ainsi à tort.
+== Rogue-Like ==
+En réalité, le Rogue-Like est plutôt l'ancêtre du Rogue-Lite, car le Rogue-Lite est en réalité une évolution du de celui-ci. Cependant, au fur du temps, le Rogue-Lite est devenu si populaire qu'il a largement dépassé le succès initial du Rogue-Like. Ce genre possède des caractéristiques assez strictes, qui se repose sur ceux prédominants dans Rogue, le jeu auquel on attribue la naissance du genre lui-même.
 
-= Shoot 'em up =
+* Le Rogue-Like est principalement tour par tour et présente des éléments de survie (le joueur doit acquérir et gérer des ressources tout au long du jeu pour survivre, comme de la nourriture, des munitions, son énergie, etc...). Cet aspect est parfois retranscrit à travers des jeux du genre "Deck building" notamment.
+* Les différents donjons doivent être générés aléatoirement, selon les règles définis par le jeux, où les différents niveaux peuvent tous avoir leur subtilités selon les décisions du développeur. Ceci est retrouvé plus que souvent aujourd'hui dans tous types de jeux, même ceux qui sont loin d'être des Rogue-Lite, mais est également au cœur du sous-genre "Dungeon Crawler".
+* L'aspect fondamental du Rogue-Like cependant est le système de mort permanente. Dans un réel Rogue-Like, mourir signifie revenir au début du jeu, au même stade exact qu'à la première partie. Il est impossible de débloquer quoi que ce soit entre les parties, le jeu est exactement le même en début de partie au niveau de ce qui est accessible au joueur, la progression existe uniquement au cours d'une seule et même partie, elle est complétement perdue lorsque le joueur meurt.
+
+Aujourd'hui, très peu de vrai Rogue-Likes sont créés, et encore moins de ceux-ci trouve un réel succès. La plupart des personnes catégorisent des jeux comme des Rogue-Like ainsi à tort, quand ceux-ci sont véritablement des Rogue-Lite. Il est commun maintenant par ailleurs d'intervertir les deux vu que l'idéologie originale du Rogue-Like est aujourd'hui extrêmement obsolète et très peu attirant.
+On pourrait considérer des exemples de vrai Rogue-Likes comme certains jeux mobiles actuels avec des caractéristiques de jeux plutôt du type arcade et sans fin, ou alors dans certains Rogue-Lites qui offrent une option de mort permanente.
+
+== Shoot 'em up ==
+
