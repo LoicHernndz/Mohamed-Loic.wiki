@@ -1,5 +1,6 @@
 Les Rogue-Lites sont en émergences depuis bientôt deux décennies et ont beaucoup évolué dans le temps, notamment en se mêlant avec d'autre genre pour créer de nouvelles expériences, mais également en donnant naissance à de tout nouveaux sous genres uniques.
-<br><br>
+<br>
+__TOC__
 == Dungeon Crawlers ==
 Ce sous-genre se focalise sur l'exploration d'environnements labyrinthiques que forment les différents niveaux. Un effort important est donc consacré à la conception des niveaux du jeu, pour qu'ils paraissent uniques, complexes et riches. Un aspect non-linéaire sera alors souvent envisagé dans la progression entre les niveaux : par exemple, le développeur pourra construire donjons aux thèmes et mécaniques différents qui pourront être sélectionnés comme le premier niveau d'une partie et un seul sera choisi aléatoirement, ainsi de suite au prochain niveau... Le joueur risque donc très peu d'avoir deux parties avec la même suite de niveaux. 
 <br><br>
