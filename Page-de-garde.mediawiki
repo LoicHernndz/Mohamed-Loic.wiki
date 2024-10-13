@@ -2,7 +2,7 @@
 
 === Histoire ===
 
-:1.Présentation des Rogue-Lite
+*[[Histoire|Présentation des Rogue-Lite]]
 ::2. Evolution du genre
 :::3. Mécanique du jeu
 ::::4. Diversité du Gameplay
