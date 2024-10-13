@@ -5,7 +5,7 @@
 *[[Histoire|Présentation des Rogue-Lite]]
 *[[Histoire|Évolution du Genre]]
 *[[Histoire|Mécanique du jeu]]
-::::4. Diversité du Gameplay
+*[[Histoire|Diversité du Gameplay]]
 
 ;Les ''Pionnier'' des Rogue-Lite
 ::1. Leurs inspirations 
