@@ -8,12 +8,19 @@ __NOTOC__
 *[[Histoire|Mécanique du jeu]]
 *[[Histoire|Diversité du Gameplay]]
 
-=== Sous-genres ===
-
-*[[Caractéristiques du Rogue-Lite|Un potentiel infini]]
-*[[Caractéristiques du Rogue-Lite|La place de l'aléatoire]]
-*[[Caractéristiques du Rogue-Lite|La difficulté]]
-
 === Caractéristiques ===
 
-cqscx
+*[[Caractéristiques-du-Rogue‐Lite|Un potentiel infini]]
+*[[Caractéristiques-du-Rogue‐Lite|La place de l'aléatoire]]
+*[[Caractéristiques-du-Rogue‐Lite|La difficulté]]
+
+=== Sous-genres ===
+
+*[[Sous‐Genres-du-Rogue‐Lite|Dungeon Crawlers]]
+*[[Sous‐Genres-du-Rogue‐Lite|Deck building]]
+*[[Sous‐Genres-du-Rogue‐Lite|Rogue-Like]]
+
+=== Ressentis ===
+
+*[[Ressenti|Ressenti sur les Rogue-Lite Par Mohamed]]
+*[[Ressenti|Ressenti sur les Rogue-Lite Par Loïc]]
