@@ -10,7 +10,7 @@ Une large majorité des Rogue-Lites aujourd'hui sont des Dungeon Crawlers aujour
 = Deck building =
 Ce sous-genre du Rogue-Lite revient aux origines en mettant en avant le style de jeu "tour par tour". Ils s'inspirent de nombreux éléments de jeux de cartes historiques, des plus modernes comme Magic The Gathering au plus anciens comme le Poker, tout en les modifiants avec des mécaniques uniques aux jeux vidéos. La tournure qui fait de ces jeux des Rogue-Lites est le fait de débloquer par exemple des nouvelles cartes à chaque parties, ou parfois même débloquer des nouveaux "personnages", qui représentent des nouvelles règles et capacités ajoutés au jeu de base. <br>
 Ces jeux sacrifient l'action et l'idée d'urgence pour donner plutôt place à la stratégie et aux connaissances profondes du fonctionnement du jeu.
-:::::::::::::::[[https://github.com/LoicHernndz/Mohamed-Loic/blob/main/Balatro.1920x1080.jpg|height=350px]]
+:::::::::::::::[[https://github.com/LoicHernndz/Mohamed-Loic/blob/main/Balatro.1920x1080.jpg|height=360px|width=640px]]
 Il y a eu une certaine émergence de ce style de jeux récemment, que l'on pourrait attribuer au succès par exemple de Balatro et Slay The Spire.
 
 = Rogue-Like =
