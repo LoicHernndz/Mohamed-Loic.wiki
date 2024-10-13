@@ -1,17 +1,19 @@
-== Dungeon Crawlers ==
-Ce sous-genre se focalise sur l'exploration d'environnement labyrinthique  que forment les différents niveaux. Un effort important est donc consacré dans la conception des niveaux du jeux, pour qu'ils paraissent uniques, complexes et riches. Un aspect non-linéaire sera alors souvent envisagé dans la progression entre les niveaux : par exemple, le développeur pourra construire différents types de donjons qui pourront être sélectionné comme premier niveau d'une partie et un seul sera choisi aléatoirement, et ainsi de suite au prochain niveau. Le joueur risque dont très peu d'avoir deux essais avec la même suite de niveaux. 
+= Dungeon Crawlers =
+Ce sous-genre se focalise sur l'exploration d'environnements labyrinthiques que forment les différents niveaux. Un effort important est donc consacré à la conception des niveaux du jeu, pour qu'ils paraissent uniques, complexes et riches. Un aspect non-linéaire sera alors souvent envisagé dans la progression entre les niveaux : par exemple, le développeur pourra construire donjons aux thèmes et mécaniques différents qui pourront être sélectionnés comme le premier niveau d'une partie et un seul sera choisi aléatoirement, ainsi de suite au prochain niveau... Le joueur risque donc très peu d'avoir deux parties avec la même suite de niveaux. 
+<br><br>
+Pour aller encore plus loin, presque tous les Dungeon Crawlers utilise la Génération Procédurale : le développeur ne créé pas le niveau à la main, ou éventuellement que certains morceaux, puis laisse le jeu construire un donjon lui-même avec certaines restrictions et règles seulement (par exemple : ci-dessous, le jeu sait que la salle de boss doit être à une distance minimum donné du départ, qu'il doit placer un magasin, une salle secrète et une salle avec un objet, une quantité moyenne de salle selon le niveau, etc...).
+:::::::::::::::::::[[https://github.com/LoicHernndz/Mohamed-Loic/blob/main/proceduralGen.gif|Test]]
+Les différents niveaux ont généralement des paternes constants, donc à chaque essais, le joueur peut prendre avantage de ses connaissances de la structure des différents niveaux pour optimiser au mieux ses ressources. Ceci récompense donc majoritairement un joueur attentif pour ces connaissances profondes qu'il a acquis sur le jeu essais après essais, plus que sur ses capacités ou les éléments qu'il a pu débloquer à un certain stade du jeu. 
+<br><br>
+Une large majorité des Rogue-Lites aujourd'hui sont des Dungeon Crawlers aujourd'hui, grâce à la banalisation de la génération procédurale et l'attractivité d'une expérience unique à chaque parties. The Binding of Isaac et Spelunky sont iconiques des jeux iconiques dans ce sous-genre.  
 
-Pour aller encore plus loin, presque tous les Dungeon Crawlers utilise la Génération Procédurale : le développeur ne créé pas le niveau à la main, ou éventuellement que certains bout, puis laisse le jeu générer le donjon lui-même avec certaines restrictions et règles seulement (le jeu sait que la salle de boss doit être à une distance minimum donné, qu'il doit placer un magasin et une salle avec un objet, une quantité moyenne de salle selon le niveau...).
-Les différents niveaux ont généralement des paternes constants, donc à chaque essais, le joueur peut prendre avantage de ses connaissances sur l'archétype des différents niveaux pour optimiser au mieux ses ressources. Ceci récompense donc plutôt un joueur attentif pour ces connaissances profondes qu'il a acquis sur le jeu essais après essais, plus que sur ses capacités ou les éléments qu'il a pu débloquer à un certain stade du jeu.
+= Deck building =
+Ce sous-genre du Rogue-Lite revient aux origines en mettant en avant le style de jeu "tour par tour". Ils s'inspirent de nombreux éléments de jeux de cartes historiques, des plus modernes comme Magic The Gathering au plus anciens comme le Poker, tout en les modifiants avec des mécaniques uniques aux jeux vidéos. La tournure qui fait de ces jeux des Rogue-Lites est le fait de débloquer par exemple des nouvelles cartes à chaque parties, ou parfois même débloquer des nouveaux "personnages", qui représentent des nouvelles règles et capacités ajoutés au jeu de base. <br>
+Ces jeux sacrifient l'action et l'idée d'urgence pour donner plutôt place à la stratégie et aux connaissances profondes du fonctionnement du jeu.
+:::::::::::::::[[https://github.com/LoicHernndz/Mohamed-Loic/blob/main/Balatro.1920x1080.jpg|height=350px]]
+Il y a eu une certaine émergence de ce style de jeux récemment, que l'on pourrait attribuer au succès par exemple de Balatro et Slay The Spire.
 
-Une large majorité des Rogue-Lites aujourd'hui sont des Dungeon Crawlers aujourd'hui, grâce à la banalisation de la génération procédurale et l'attrait d'une expérience unique à chaque parties. The Binding of Isaac et Spelunky sont iconiques dans ce genre.  
+= Rogue-Like =
+En réalité, le Rogue-Like est plutôt l'ancêtre du Rogue-Lite, car le Rogue-Lite est en réalité une évolution du de celui-ci. Cependant, au fur du temps, le Rogue-Lite est devenu si populaire qu'il a largement dépassé le succès initial du Rogue-Like. Aujourd'hui, très peu de réels Rogue-Like sont créés aujourd'hui, et encore moins de ceux-ci trouve un réel succès. La plupart des personnes catégorisent des jeux comme des Rogue-Like ainsi à tort.
 
-== Deck building ==
-Ce sous genre du Rogue-Lite revient aux origines du genre en mettant en avant le style de jeu "tour par tour". Ils s'inspirent de nombreux éléments de jeux de cartes historiques, des plus modernes comme Magic au plus modernes comme le Poker, tout en les modifiants avec des mécaniques uniques aux jeux vidéos. La tournure qui fait de ces jeux des Rogue-Lites est le fait de débloquer par exemple des nouvelles cartes à chaque parties, ou parfois même débloquer des nouveaux "personnages" qui représentent des nouvelles règles dans le jeu de base.
-Ces jeux sacrifie l'action et l'idée d'urgence pour donner plutôt place à la stratégie et aux connaissances du fonctionnement du jeu.
-
-Il y a eu une certaine émergence de ce style de jeux récemment, que l'on pourrait attribuer au succès de jeu comme Balatro et Slay The Spire.
-
-== Rogue-Like ==
-
-== Shoot 'em up ==
+= Shoot 'em up =
