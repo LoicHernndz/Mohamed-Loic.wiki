@@ -2,10 +2,10 @@
 
 === Histoire ===
 
-;Présentation des Rogue-Lite
-::1. Histoire 
-:::2. Dates 
-::::3. Style
+:1.Présentation des Rogue-Lite
+::2. Evolution du genre
+:::3. Mécanique du jeu
+::::4. Caractéristique 
 
 ;Les ''Pionnier'' des Rogue-Lite
 ::1. Leurs inspirations 
